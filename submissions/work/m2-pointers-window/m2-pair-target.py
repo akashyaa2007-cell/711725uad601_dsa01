@@ -3,6 +3,7 @@ def pair_with_target_sum(nums, target):
     left, right = 0, len(nums) - 1
 
     while left < right:
+
         total = nums[left] + nums[right]
 
         if total == target:

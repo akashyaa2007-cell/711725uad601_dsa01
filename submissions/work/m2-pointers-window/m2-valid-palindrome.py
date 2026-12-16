@@ -1,9 +1,9 @@
 def is_palindrome(s):
+
     left, right = 0, len(s) - 1
 
     while left < right:
 
-        # Skip non-letter and non-digit characters
         if not s[left].isalnum():
             left += 1
             continue
@@ -12,7 +12,6 @@ def is_palindrome(s):
             right -= 1
             continue
 
-        # Compare characters ignoring case
         if s[left].lower() != s[right].lower():
             return False
 

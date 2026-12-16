@@ -1,7 +1,9 @@
 def is_palindrome(word):
+
     left, right = 0, len(word) - 1
 
     while left < right:
+
         if word[left].lower() != word[right].lower():
             return False
 
