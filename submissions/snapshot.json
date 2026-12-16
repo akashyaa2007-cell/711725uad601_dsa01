@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T10:32:08Z",
+  "generated_at": "2026-12-16T10:41:39Z",
   "installation_id": "7d8f78b3-f356-43c2-9915-16ab916ff391",
   "integrity_flags": [],
-  "log_head_hash": "015f913c10f109d0bd6e8416fe96b48619f47d10465810772dc2df20dd0263be",
-  "log_head_seq": 88,
-  "previous_commit": "aee506e9fe546c6be833c5b6b5a763ed46f62bb9",
-  "previous_snapshot_hash": "d5ca90816f789bf449f20f804c8bd6d02786fd4bd97d3063282eff0ccd37d18e",
+  "log_head_hash": "35501bedb3a5dac1663660197effbcefc2b636877cda8a6192ef31e7defba32d",
+  "log_head_seq": 106,
+  "previous_commit": "a77cd3e1ad6c3871aa1b99fc1661de298bddee0d",
+  "previous_snapshot_hash": "fcc1c048f00ee9f15b3833279091d425328fadc9eb53ebe02221025e7a1a6d2a",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "ea991d01-1f65-4eee-b09a-a625c378b81f",
+  "snapshot_id": "b8566186-6809-4dd6-a5d5-45909f1b967a",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -372,7 +372,7 @@
         "activities": [
           {
             "activity_id": "m4-binary-search",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 3,
               "score": 3
@@ -399,7 +399,7 @@
           },
           {
             "activity_id": "m4-first-bad",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 3,
               "score": 3
@@ -408,7 +408,7 @@
           },
           {
             "activity_id": "m4-fix-binary-search",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 2,
               "score": 2
@@ -417,24 +417,6 @@
           },
           {
             "activity_id": "m4-log-steps",
-            "attempts": 1,
-            "best_score": {
-              "max": 1,
-              "score": 1
-            },
-            "passed": true
-          },
-          {
-            "activity_id": "m4-needs-sorted",
-            "attempts": 1,
-            "best_score": {
-              "max": 1,
-              "score": 1
-            },
-            "passed": true
-          },
-          {
-            "activity_id": "m4-order-binary-search",
             "attempts": 2,
             "best_score": {
               "max": 1,
@@ -443,8 +425,26 @@
             "passed": true
           },
           {
+            "activity_id": "m4-needs-sorted",
+            "attempts": 2,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
+          },
+          {
+            "activity_id": "m4-order-binary-search",
+            "attempts": 3,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
+          },
+          {
             "activity_id": "m4-predict-mids",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -453,7 +453,7 @@
           },
           {
             "activity_id": "m4-search-insert",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 3,
               "score": 3
@@ -463,7 +463,10 @@
         ],
         "activities_passed": 8,
         "activities_total": 11,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 7000
+        },
         "module_id": "m4-binary-search"
       },
       {
@@ -681,7 +684,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 300
+    "xp_total": 301
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",

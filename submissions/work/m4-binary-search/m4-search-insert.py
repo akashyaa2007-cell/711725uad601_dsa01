@@ -7,8 +7,10 @@ def search_insert(nums, target):
 
         if nums[mid] == target:
             return mid
+
         elif nums[mid] < target:
             low = mid + 1
+
         else:
             high = mid - 1
 

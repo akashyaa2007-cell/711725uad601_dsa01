@@ -2,7 +2,6 @@
 def search(nums, target):
     low, high = 0, len(nums) - 1
 
-    # halve the range until you find target or the range is empty
     while low <= high:
         mid = (low + high) // 2
 
