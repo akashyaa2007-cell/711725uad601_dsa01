@@ -1,4 +1,3 @@
-
 def is_valid(s):
     pairs = {")": "(", "]": "[", "}": "{"}
     stack = []

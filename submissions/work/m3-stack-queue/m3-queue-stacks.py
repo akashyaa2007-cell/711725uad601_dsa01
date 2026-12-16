@@ -1,4 +1,3 @@
-
 class MyQueue:
 
     def __init__(self):
@@ -14,7 +13,7 @@ class MyQueue:
                 self.outbox.append(self.inbox.pop())
 
         if not self.outbox:
-            raise IndexError("Queue is empty")
+            return None
 
         return self.outbox.pop()
 
@@ -24,7 +23,7 @@ class MyQueue:
                 self.outbox.append(self.inbox.pop())
 
         if not self.outbox:
-            raise IndexError("Queue is empty")
+            return None
 
         return self.outbox[-1]
 
@@ -33,7 +32,6 @@ class MyQueue:
 
 
 q = MyQueue()
-
 q.push(1)
 q.push(2)
 
